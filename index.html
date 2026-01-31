@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Brainrot Clicker</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- News ticker -->
+    <div id="ticker">
+        <div id="ticker-content"></div>
+    </div>
+
+    <!-- Code input (top right) -->
+    <div id="code-box">
+        <input type="text" id="code-input" placeholder="Code" maxlength="4">
+        <span id="code-status"></span>
+    </div>
+
+    <!-- Chaos layers -->
+    <div id="dvd-layer"></div>
+    <div id="content-layer"></div>
+
+    <!-- Main UI -->
+    <div id="main-ui">
+        <button id="click-btn">Click me</button>
+        <div id="counter"><span id="amount">0</span> brainrot</div>
+        <div id="sps"><span id="sps-num">0</span> per second</div>
+        <div id="multiplier-display"></div>
+        
+        <!-- Affordable upgrades show here -->
+        <div id="upgrade-row"></div>
+        
+        <!-- More upgrades button -->
+        <button id="shop-btn">More Upgrades</button>
+    </div>
+
+    <!-- Full shop panel -->
+    <div id="shop-panel" class="hidden">
+        <div class="panel-header">
+            <span>Upgrades</span>
+            <button class="close-btn" onclick="closeShop()">×</button>
+        </div>
+        <div id="shop-items"></div>
+    </div>
+
+    <!-- Ending screen - Tranquility -->
+    <div id="ending-screen" class="hidden">
+        <img src="switzerland.png" id="ending-bg" alt="Switzerland">
+        <div id="ending-content">
+            <h1>Tranquility</h1>
+            <p>You escaped the brainrot.</p>
+            <p class="sub">Touch grass. Breathe fresh air. Find peace.</p>
+            <button id="restart-btn">Return to the Rot</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
